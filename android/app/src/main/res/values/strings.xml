@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">سيجا صعيدي</string>
+    <string name="title_activity_main">سيجا صعيدي</string>
+    <string name="package_name">com.planx.segasaeedi</string>
+    <string name="custom_url_scheme">com.planx.segasaeedi</string>
+</resources>
